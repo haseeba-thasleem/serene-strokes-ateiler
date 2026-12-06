@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="none" stroke="#dfba73" stroke-width="2"/>
+  <circle cx="50" cy="50" r="35" fill="none" stroke="#dfba73" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" fill="none" stroke="#dfba73" stroke-width="2"/>
+  <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" transform="rotate(90, 50, 50)" fill="none" stroke="#dfba73" stroke-width="2"/>
+  <circle cx="50" cy="50" r="5" fill="#dfba73"/>
+</svg>

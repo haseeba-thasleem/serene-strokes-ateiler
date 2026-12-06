@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Step into Serene Strokes Atelier by Shivamaala. A premium art gallery presenting intricate, handcrafted contemporary Indian Mandala art that honors cultural heritage with modern design.">
+  <title>Serene Strokes Atelier | Contemporary Indian Mandala Gallery</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <!-- Vintage Paper Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- Interactive Dynamic Gold Light Back-glow -->
+  <div class="background-glow"></div>
+
+
+
+  <!-- ==========================================
+       Header & Navigation
+       ========================================== -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <!-- Brand Logo on Left -->
+      <a href="#" class="nav-brand" aria-label="Serene Strokes Atelier Home">
+        <!-- SVG Monogram/Mini Mandala Logo -->
+        <svg class="nav-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="none" />
+          <circle cx="50" cy="50" r="35" fill="none" stroke-dasharray="4 2" />
+          <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" />
+          <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" transform="rotate(90, 50, 50)" />
+          <circle cx="50" cy="50" r="5" fill="#dfba73" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">Serene Strokes</span>
+          <span class="brand-subtitle">Atelier</span>
+          <span class="brand-author">By Shivamaala</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links (Center) -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       Hero Section
+       ========================================== -->
+  <main>
+    <section class="hero" id="home">
+      <!-- Particle Flow Canvas Background -->
+      <canvas id="home-particles" class="home-particles-canvas"></canvas>
+
+      <div class="hero-container">
+        <!-- Small Centered Label Badge -->
+        <div class="hero-badge">
+          <span>Contemporary Indian Mandala Gallery</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-italic">A Gallery</span> of <br>
+          <span class="title-gradient">Timeless Creations</span>.
+        </h1>
+
+        <!-- Short Description -->
+        <p class="hero-description">
+          Step into a gallery where intricate handcrafted Mandala art honors India's cultural legacy 
+          while embracing modern design and artistic innovation. Created with devotion by Shivamaala.
+        </p>
+
+        <!-- Call to action buttons -->
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary" id="btnExplore">
+            <span>Explore Gallery</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 4px; transition: transform 0.3s ease;">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="btnContact">
+            <span>Contact Us</span>
+          </a>
+        </div>
+
+        <!-- Decorative elements -->
+        <div class="hero-deco-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         About Shivamaala Section
+         ========================================== -->
+    <section class="about" id="about" aria-labelledby="about-section-heading">
+      <!-- Rotating SVG Background Mandala for About Section -->
+      <svg class="about-background-mandala" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="gold-radial-about" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#dfba73" stop-opacity="0.6"/>
+            <stop offset="70%" stop-color="#c5a059" stop-opacity="0.2"/>
+            <stop offset="100%" stop-color="#8c713b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        
+        <!-- Central Glow Core -->
+        <circle cx="200" cy="200" r="10" fill="url(#gold-radial-about)" opacity="0.3"/>
+        
+        <!-- Intricate Center Mandala Core -->
+        <circle cx="200" cy="200" r="6" stroke="#dfba73" stroke-width="1" fill="none"/>
+        <circle cx="200" cy="200" r="12" stroke="#dfba73" stroke-width="0.75" fill="none" stroke-dasharray="2 1"/>
+        <circle cx="200" cy="200" r="22" stroke="#c5a059" stroke-width="1.2" fill="none"/>
+        
+        <!-- Inner Petal Ring (12 Petals) -->
+        <g stroke="#dfba73" stroke-width="0.75" fill="none" opacity="0.85">
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(30, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(60, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(90, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(120, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(150, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(180, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(210, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(240, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(270, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(300, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(330, 200, 200)" />
+        </g>
+    
+        <!-- Concentric Ring Details -->
+        <circle cx="200" cy="200" r="32" stroke="#dfba73" stroke-width="0.8" fill="none" stroke-dasharray="3 3"/>
+        <circle cx="200" cy="200" r="45" stroke="#c5a059" stroke-width="1" fill="none"/>
+        <circle cx="200" cy="200" r="49" stroke="#dfba73" stroke-width="0.5" fill="none" stroke-dasharray="1 2"/>
+    
+        <!-- Geometric Star Ring -->
+        <g stroke="#dfba73" stroke-width="0.75" fill="none" opacity="0.7">
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" />
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" transform="rotate(30, 200, 200)" />
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" transform="rotate(60, 200, 200)" />
+        </g>
+    
+        <!-- Middle Floral Spoke Ring (24 Spokes) -->
+        <circle cx="200" cy="200" r="75" stroke="#c5a059" stroke-width="1.2" fill="none"/>
+        <g stroke="#c5a059" stroke-width="0.5" fill="none" opacity="0.6">
+          <line x1="200" y1="125" x2="200" y2="75" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(15, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(30, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(45, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(60, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(75, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(90, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(105, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(120, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(135, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(150, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(165, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(180, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(195, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(210, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(225, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(240, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(255, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(270, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(285, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(300, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(315, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(330, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(345, 200, 200)" />
+        </g>
+    
+        <!-- Outer Detailed Scalloped Border -->
+        <circle cx="200" cy="200" r="115" stroke="#dfba73" stroke-width="0.8" fill="none" stroke-dasharray="4 2"/>
+        <circle cx="200" cy="200" r="128" stroke="#c5a059" stroke-width="1.5" fill="none"/>
+        <circle cx="200" cy="200" r="134" stroke="#dfba73" stroke-width="0.6" fill="none" stroke-dasharray="1 3"/>
+    
+        <!-- Large Outer Petals (16 Petals) -->
+        <g stroke="#dfba73" stroke-width="0.8" fill="none" opacity="0.45">
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(22.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(45, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(67.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(90, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(112.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(135, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(157.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(180, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(202.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(225, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(247.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(270, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(292.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(315, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(337.5, 200, 200)" />
+        </g>
+    
+        <!-- Outer Border Circles and Frame Elements -->
+        <circle cx="200" cy="200" r="160" stroke="#8c713b" stroke-width="0.8" fill="none" opacity="0.5"/>
+        <circle cx="200" cy="200" r="175" stroke="#dfba73" stroke-width="0.5" fill="none" stroke-dasharray="8 4" opacity="0.3"/>
+      </svg>
+
+      <!-- Centered Section Header -->
+      <div class="about-header-centered">
+        <h2 id="about-section-heading" class="about-section-title">About</h2>
+        <div class="gallery-divider"></div>
+      </div>
+
+      <div class="about-container">
+        <!-- Left Side: Artwork Image Frame -->
+        <div class="about-image-wrapper">
+          <div class="about-image-frame">
+            <img src="images/about_artist.jpg" alt="Shivamaala painting a detailed, handcrafted purple and teal mandala by hand" class="about-image">
+          </div>
+          <!-- Decorative Vintage Corner Accents -->
+          <div class="frame-accent top-left"></div>
+          <div class="frame-accent top-right"></div>
+          <div class="frame-accent bottom-left"></div>
+          <div class="frame-accent bottom-right"></div>
+        </div>
+
+        <!-- Right Side: Narrative Copy & Keywords -->
+        <div class="about-content">
+          <h2 id="about-heading" class="about-title">Original Handcrafted Mandala Art</h2>
+          
+          <p class="about-lead">
+            Not Just a Passion... <strong>Creating an Identity</strong>
+          </p>
+          
+          <div class="about-body">
+            <p>
+              Every mandala by <strong>Shivamaala</strong> is an original handcrafted creation, thoughtfully designed to reflect balance, harmony, and artistic excellence. Inspired by India's rich cultural heritage and interpreted through a contemporary perspective, each artwork is a celebration of precision, patience, and creativity.
+            </p>
+            <p>
+              More than decorative pieces, these mandalas are created to bring a sense of peace, mindfulness, and timeless beauty into every space. Each intricate detail tells a story, transforming traditional craftsmanship into meaningful works of art that inspire and connect.
+            </p>
+          </div>
+
+          <div class="about-signature">
+            <span class="sig-name">Shivamaala</span>
+            <span class="sig-title">Artist & Creator</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Explore Gallery Section
+         ========================================== -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="gallery-header-centered">
+        <h2 id="gallery-heading" class="gallery-title">Explore Gallery</h2>
+        <div class="gallery-divider"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Card 1: Sanskrit Blue Mandala -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_blue_mandala.jpg" alt="Sanskrit Blue Mandala by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Sanskrit Blue Mandala</h3>
+            <p class="card-desc">An intricate exploration of ancient Sanskrit syllables layered in deep indigo and shimmering gold gradients.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 2: Sacred Geometry Bookmarks -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_bookmarks.jpg" alt="Sacred Geometry Bookmarks by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Sacred Geometry Bookmarks</h3>
+            <p class="card-desc">Hand-painted gold mandala motifs on premium textured cardstock, designed to accompany your literary journeys.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 3: Framed Antique Gold Mandala -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_framed_mandala.jpg" alt="Framed Antique Gold Mandala by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Framed Antique Gold Mandala</h3>
+            <p class="card-desc">A statement centerpiece combining antique gold pigments and microscopic dotting in a dark mahogany frame.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 4: Emerald Forest Mandala -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_green_mandala.jpg" alt="Emerald Forest Mandala by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Emerald Forest Mandala</h3>
+            <p class="card-desc">A lush concentric circle design in emerald, teal, and gold, representing natural balance and grounding energy.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 5: Empowered Aura Keychains -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_keychains.jpg" alt="Empowered Aura Keychains by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Empowered Aura Keychains</h3>
+            <p class="card-desc">Miniature hand-painted mandala charms on wood blocks, carrying a portable anchor of peace wherever you travel.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 6: Amethyst Meditative Mandala -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_purple_mandala.jpg" alt="Amethyst Meditative Mandala by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Amethyst Meditative Mandala</h3>
+            <p class="card-desc">A purple-hued mandala centered around a singular radiant gold core, created with devotion to bring calm focus.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+
+        <!-- Card 7: Sun & Moon Twin Mandalas -->
+        <div class="gallery-card">
+          <div class="card-image-container">
+            <img src="images/product_two_mandalas.jpg" alt="Sun & Moon Twin Mandalas by Shivamaala" class="card-image">
+            <div class="card-overlay-border"></div>
+            <div class="card-bracket top-left"></div>
+            <div class="card-bracket top-right"></div>
+            <div class="card-bracket bottom-left"></div>
+            <div class="card-bracket bottom-right"></div>
+          </div>
+          <div class="card-details">
+            <h3 class="card-title">Sun & Moon Twin Mandalas</h3>
+            <p class="card-desc">A dual composition exploring dualities—light and shadow, active and passive—expressed in matching gold circles.</p>
+            <a href="#contact" class="card-btn">Inquire Creation</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Contact Section
+         ========================================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-section-heading">
+
+      <!-- Background Mandala SVG (5-10% opacity) -->
+      <svg class="contact-background-mandala" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="gold-radial-contact" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#dfba73" stop-opacity="0.6"/>
+            <stop offset="70%" stop-color="#c5a059" stop-opacity="0.2"/>
+            <stop offset="100%" stop-color="#8c713b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        
+        <!-- Central Glow Core -->
+        <circle cx="200" cy="200" r="10" fill="url(#gold-radial-contact)" opacity="0.3"/>
+        
+        <!-- Intricate Center Mandala Core -->
+        <circle cx="200" cy="200" r="6" stroke="#dfba73" stroke-width="1" fill="none"/>
+        <circle cx="200" cy="200" r="12" stroke="#dfba73" stroke-width="0.75" fill="none" stroke-dasharray="2 1"/>
+        <circle cx="200" cy="200" r="22" stroke="#c5a059" stroke-width="1.2" fill="none"/>
+        
+        <!-- Inner Petal Ring (12 Petals) -->
+        <g stroke="#dfba73" stroke-width="0.75" fill="none" opacity="0.85">
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(30, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(60, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(90, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(120, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(150, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(180, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(210, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(240, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(270, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(300, 200, 200)" />
+          <path d="M 200,178 C 205,188 205,192 200,200 C 195,192 195,188 200,178 Z" transform="rotate(330, 200, 200)" />
+        </g>
+    
+        <!-- Concentric Ring Details -->
+        <circle cx="200" cy="200" r="32" stroke="#dfba73" stroke-width="0.8" fill="none" stroke-dasharray="3 3"/>
+        <circle cx="200" cy="200" r="45" stroke="#c5a059" stroke-width="1" fill="none"/>
+        <circle cx="200" cy="200" r="49" stroke="#dfba73" stroke-width="0.5" fill="none" stroke-dasharray="1 2"/>
+    
+        <!-- Geometric Star Ring -->
+        <g stroke="#dfba73" stroke-width="0.75" fill="none" opacity="0.7">
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" />
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" transform="rotate(30, 200, 200)" />
+          <polygon points="200,140 235,235 140,200 260,200 165,235 200,140" transform="rotate(60, 200, 200)" />
+        </g>
+    
+        <!-- Middle Floral Spoke Ring (24 Spokes) -->
+        <circle cx="200" cy="200" r="75" stroke="#c5a059" stroke-width="1.2" fill="none"/>
+        <g stroke="#c5a059" stroke-width="0.5" fill="none" opacity="0.6">
+          <line x1="200" y1="125" x2="200" y2="75" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(15, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(30, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(45, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(60, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(75, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(90, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(105, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(120, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(135, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(150, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(165, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(180, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(195, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(210, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(225, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(240, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(255, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(270, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(285, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(300, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(315, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(330, 200, 200)" />
+          <line x1="200" y1="125" x2="200" y2="75" transform="rotate(345, 200, 200)" />
+        </g>
+    
+        <!-- Outer Detailed Scalloped Border -->
+        <circle cx="200" cy="200" r="115" stroke="#dfba73" stroke-width="0.8" fill="none" stroke-dasharray="4 2"/>
+        <circle cx="200" cy="200" r="128" stroke="#c5a059" stroke-width="1.5" fill="none"/>
+        <circle cx="200" cy="200" r="134" stroke="#dfba73" stroke-width="0.6" fill="none" stroke-dasharray="1 3"/>
+    
+        <!-- Large Outer Petals (16 Petals) -->
+        <g stroke="#dfba73" stroke-width="0.8" fill="none" opacity="0.45">
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(22.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(45, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(67.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(90, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(112.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(135, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(157.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(180, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(202.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(225, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(247.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(270, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(292.5, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(315, 200, 200)" />
+          <path d="M 200,55 C 215,80 230,100 200,128 C 170,100 185,80 200,55 Z" transform="rotate(337.5, 200, 200)" />
+        </g>
+    
+        <!-- Outer Border Circles and Frame Elements -->
+        <circle cx="200" cy="200" r="160" stroke="#8c713b" stroke-width="0.8" fill="none" opacity="0.5"/>
+        <circle cx="200" cy="200" r="175" stroke="#dfba73" stroke-width="0.5" fill="none" stroke-dasharray="8 4" opacity="0.3"/>
+      </svg>
+
+      <!-- Centered Section Header -->
+      <div class="contact-header-centered">
+        <h2 id="contact-section-heading" class="contact-section-title">Contact</h2>
+        <div class="gallery-divider"></div>
+      </div>
+
+      <div class="contact-container">
+        <!-- Left Column: Typography -->
+        <div class="contact-content">
+          <span class="contact-subtitle">We'd love to hear from you</span>
+          <h3 class="contact-title-left">GET IN TOUCH.</h3>
+          <p class="contact-desc-left">
+            Whether you're looking to acquire an original mandala artwork, enquire about a custom commission, or simply wish to learn more about our gallery, we're here to assist you.
+          </p>
+        </div>
+
+        <!-- Right Column: Info Cards -->
+        <div class="contact-info-list">
+          <!-- Card 1: Location -->
+          <a href="https://www.google.com/maps/place/Vedaranyam,+Tamil+Nadu" target="_blank" rel="noopener noreferrer" class="contact-info-card interactive-card">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="card-text">
+              <span class="info-label">Location</span>
+              <span class="info-value">Vedaranyam, India</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </div>
+          </a>
+
+          <!-- Card 2: Instagram -->
+          <a href="https://www.instagram.com/serene_strokes__atelier?igsh=d3llOWV0MDJzdTJy" target="_blank" rel="noopener noreferrer" class="contact-info-card interactive-card">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <div class="card-text">
+              <span class="info-label">Instagram</span>
+              <span class="info-value">@serene_strokes__atelier</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </div>
+          </a>
+
+          <!-- Card 3: WhatsApp -->
+          <a href="https://wa.me/919003640673" target="_blank" rel="noopener noreferrer" class="contact-info-card interactive-card">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <div class="card-text">
+              <span class="info-label">WhatsApp</span>
+              <span class="info-value">+91 90036 40673</span>
+            </div>
+            <div class="card-arrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Integrated Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+          <!-- Footer Left: Branding & Tagline -->
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg class="footer-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="none" />
+                <circle cx="50" cy="50" r="35" fill="none" stroke-dasharray="4 2" />
+                <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" />
+                <path d="M 50,20 C 55,35 65,45 50,80 C 35,45 45,35 50,20 Z" transform="rotate(90, 50, 50)" />
+                <circle cx="50" cy="50" r="5" fill="#dfba73" />
+              </svg>
+              <div class="footer-brand-text">
+                <span class="footer-brand-title">Serene Strokes</span>
+                <span class="footer-brand-subtitle">Atelier</span>
+              </div>
+            </div>
+            <p class="footer-tagline">
+              Intricate handcrafted contemporary Indian Mandala art. Honoring cultural heritage with timeless, luxurious design.
+            </p>
+          </div>
+
+          <!-- Footer Center: Navigation Links -->
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Home</a></li>
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#gallery" class="footer-link">Gallery</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Footer Right: Connect Channels -->
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Connect</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.instagram.com/serene_strokes__atelier?igsh=d3llOWV0MDJzdTJy" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+              <li><a href="https://wa.me/919003640673" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a></li>
+              <li><a href="https://www.google.com/maps/place/Vedaranyam,+Tamil+Nadu" target="_blank" rel="noopener noreferrer" class="footer-link">Location</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom: Copyright & Decorative Mandala Core -->
+        <div class="footer-bottom">
+          <div class="footer-bottom-deco">
+            <span></span>
+            <svg class="footer-mini-star" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <polygon points="12,2 15,9 22,9 17,14 19,21 12,17 5,21 7,14 2,9 9,9" />
+            </svg>
+            <span></span>
+          </div>
+          <p class="footer-copyright">
+            &copy; 2026 Serene Strokes Atelier. All Rights Reserved. Created by Shivamaala.
+          </p>
+        </div>
+      </footer>
+  </main>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+  <div class="custom-cursor-outline" id="cursorOutline"></div>
+
+  <!-- JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
